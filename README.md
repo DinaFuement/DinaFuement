@@ -9,9 +9,7 @@ Most of my work happens where an app meets real people: caregivers checking in t
 **What I'm working on**
 
 - **A caregiver management app** (work, private repo). It's live on Android and iOS with 1.5k+ active users. I work across the whole stack, from API models and repositories to BLoC and the UI. Lately that's been dynamic terms & conditions, W2 / 1099 form rules, and actionable push notifications.
-- **[SunStar Rice Traders Billing](./)**: a fully offline billing app for a rice wholesaler in Salem. It has ten modules, over 95 Dart files, and no backend.
 - **[Shop billing + daily gold alert](./)**: billing for a friend's store on Firebase, plus a small agent that runs every morning from GitHub Actions and emails the owner the gold price.
-- **[My portfolio](./)**: built in Flutter Web, designed in Google Stitch first, hosted on Vercel.
 
 **What I reach for**
 
